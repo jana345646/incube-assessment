@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js Posts Dashboard
 
-## Getting Started
+A responsive dashboard built with Next.js and Redux Toolkit to display, filter, and sort posts from DummyJSON.
 
-First, run the development server:
+##  Features
+- **Client-side Filtering:** Fast filtering by tags and users.
+- **Dynamic Sorting:** Sort posts by ID, Views, or Reactions.
+- **Pagination:** Smooth navigation through large sets of data.
+- **Post Details:** View comments and full post content in a separate page.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+##  Setup Steps
+1. Clone the repository: `git clone [Your-Repo-URL]`
+2. Install dependencies: `npm install`
+3. Run the development server: `npm run dev`
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+##  Architecture & State Approach
+- **Redux Toolkit:** Used to manage global state for posts, comments, and users. This ensures data consistency across the Home page and Details page.
+- **Component-Based:** Logic is separated into reusable components like `Postcard`, `PaginationControls`, and `SortControls`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+##  Tradeoffs
+- **Client-side Processing:** Fetching 250 posts initially allows for instant filtering and sorting, improving user experience by eliminating loading states during interaction.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+##  Future Improvements
+- Implement RTK Query for better caching.
+- Add comprehensive Unit Tests for filtering logic.
+- Add "Add New Post" and "Delete Post" functionality.
